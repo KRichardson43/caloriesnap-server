@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "CalorieSnap",
+    "slug": "caloriesnap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "com.yourco.caloriesnap",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Scan barcodes and photograph meals to log calories.",
+        "NSPhotoLibraryUsageDescription": "Choose meal photos to estimate calories."
+      }
+    },
+    "android": {
+      "package": "com.yourco.caloriesnap",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-image-picker",
+      "expo-secure-store"
+    ]
+  }
+}
